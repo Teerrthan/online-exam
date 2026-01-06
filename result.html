@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Exam Result</title>
+    </head>
+    <body>
+        <h2>Result</h2>
+        <script>
+            let marks = localStorage.getItem("score");
+            document.write("Your score: " + marks + " / 3 <br>");
+            if (marks >= 2) {
+                document.write("Status: Pass");
+            } else {
+                document.write("Status: Fail");
+            }
+        </script>
+    </body>
+</html>
